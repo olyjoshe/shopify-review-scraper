@@ -143,7 +143,6 @@ async function scrapeReviews(url) {
     allReviews.push(...pageReviews);
 
     if (!hasNextPage($, page)) break;
-    if (page >= 50) break; // safety cap
 
     page++;
     await new Promise(r => setTimeout(r, 700));
